@@ -1,11 +1,9 @@
 {
  "format": "pensionsrechner-werte",
  "version": 1,
- "erstellt": "2026-12-31T12:25:56+00:00",
- "jahr": 2026,
+ "erstellt": "2027-01-01T12:54:32+00:00",
+ "jahr": 2027,
  "quellen": [
-  "WKO – Einkommensteuer & Absetzbeträge 2026",
-  "WKO – Beitragswesen Selbständige 2026",
   "WKO – Gewerbliche SV-Beiträge (aktuell)",
   "Forvis Mazars – Personalverrechnungswerte 2026",
   "finanz.at – Pensionistenabsetzbetrag",
@@ -13,119 +11,65 @@
   "raisin.com – Einkommensteuer",
   "selbststaendig-machen.at – SVS-Beiträge"
  ],
- "fehler": [],
+ "fehler": [
+  "WKO – Einkommensteuer & Absetzbeträge 2027: HTTP Error 404: Not Found",
+  "WKO – Beitragswesen Selbständige 2027: HTTP Error 404: Not Found"
+ ],
  "werte": {
-  "pab": {
-   "wert": 1020.0,
-   "jahr_ok": true,
-   "kontext": "finanz.at – Pensionistenabsetzbetrag: …Pensionistenabsetzbetrag höchstens 1.020 Euro, der erhöhte Pensionistenabsetzbetrag höchst…",
+  "svs_uv": {
+   "wert": 12.95,
+   "jahr_ok": false,
+   "kontext": "WKO – Gewerbliche SV-Beiträge (aktuell): …Unfallversicherung (UV) ist ein (einkommensunabhängiger) Pauschalbetrag von € 12,95 für jeden Kalendermonat zu entrichten. Beitragss…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
-    "Forvis Mazars – Personalverrechnungswerte 2026",
+    "WKO – Gewerbliche SV-Beiträge (aktuell)"
+   ]
+  },
+  "pab": {
+   "wert": 1044.0,
+   "jahr_ok": true,
+   "kontext": "finanz.at – Pensionistenabsetzbetrag: …Pensionistenabsetzbetrag bis zu 1.044 Euro ; eingeschliffen wird zwischen 22.104 und 32…",
+   "quellen": [
     "finanz.at – Pensionistenabsetzbetrag"
    ]
   },
   "pab_von": {
-   "wert": 21614.0,
+   "wert": 22104.0,
    "jahr_ok": true,
-   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Pensionistenabsetzbetrag (jährlich): € 1.020,00 (Einschleifgrenzen: € 21.614,00 bis € 31.494,00), erhöhter Pensionistenabsetzbetr…",
+   "kontext": "finanz.at – Pensionistenabsetzbetrag: …Pensionistenabsetzbetrag bis zu 1.044 Euro ; eingeschliffen wird zwischen 22.104 und 32.208 Euro. Höhe des Pensionistenabsetzbetr…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
-    "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanz.at – Pensionistenabsetzbetrag"
    ]
   },
   "pab_bis": {
-   "wert": 31494.0,
+   "wert": 32208.0,
    "jahr_ok": true,
-   "kontext": "finanz.at – Pensionistenabsetzbetrag: …teuer auf die Pension. Er beträgt 2027 bis zu 1.044 Euro (2026: 1.020 Euro) und steht bei Pensionseinkünften bis 32.208 Euro im Jahr (2026: 31.494 Euro) automatisch zu. Der erhöhte Pensionistenabs…",
+   "kontext": "finanz.at – Pensionistenabsetzbetrag: …Pensionistenabsetzbetrag bis zu 1.044 Euro ; eingeschliffen wird zwischen 22.104 und 32.208 Euro. Höhe des Pensionistenabsetzbetrags: Jahr…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
-    "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanz.at – Pensionistenabsetzbetrag"
    ]
   },
   "pab_erh": {
-   "wert": 1502.0,
+   "wert": 1537.0,
    "jahr_ok": true,
-   "kontext": "finanz.at – Pensionistenabsetzbetrag: …erhöhte Pensionistenabsetzbetrag höchstens 1.502 Euro. 2027 steigen die Beträge auf 1.044 Euro bzw…",
+   "kontext": "finanz.at – Pensionistenabsetzbetrag: …o pro Jahr (2026: 1.020 Euro) und verringert sich bei höheren Pensionseinkünften. Der erhöhte Pensionistenabsetzbetrag beträgt 2027 bis zu 1.537 Euro pro Jahr (2026: 1.502 Euro). Für den erhöht…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
-    "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanz.at – Pensionistenabsetzbetrag"
    ]
   },
   "pab_erh_von": {
-   "wert": 24616.0,
+   "wert": 25174.0,
    "jahr_ok": true,
-   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …erhöhter Pensionistenabsetzbetrag € 1.502,00 (Einschleifgrenzen: € 24.616,00 bis € 31.494,00). Lohnsteuertabelle 2026 Da si…",
+   "kontext": "finanz.at – Pensionistenabsetzbetrag: …ese Voraussetzungen erfüllt sind: Die Pensionseinkünfte betragen höchstens 31.494 Euro im Jahr (2027: 32.208 Euro). Bis 24.616 Euro (2027: 25.174 Euro) gibt es den vollen Betrag, darüber verringe…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
-    "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanz.at – Pensionistenabsetzbetrag"
    ]
   },
   "pab_erh_bis": {
-   "wert": 31494.0,
+   "wert": 32208.0,
    "jahr_ok": true,
-   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …erhöhter Pensionistenabsetzbetrag € 1.502,00 (Einschleifgrenzen: € 24.616,00 bis € 31.494,00). Lohnsteuertabelle 2026 Da sich aus dem Einko…",
+   "kontext": "finanz.at – Pensionistenabsetzbetrag: …1.537 Euro. Er steht zu, wenn alle diese Voraussetzungen erfüllt sind: Die Pensionseinkünfte betragen höchstens 31.494 Euro im Jahr (2027: 32.208 Euro). Bis 24.616 Euro (2027: 25.174 Euro) gibt e…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
-    "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanz.at – Pensionistenabsetzbetrag"
-   ]
-  },
-  "svs_grenze": {
-   "wert": 6613.2,
-   "jahr_ok": true,
-   "kontext": "WKO – Beitragswesen Selbständige 2026: …Versicherungsgrenze (= Gewinn) - € 6.613,20 MBG € 551,10 € 6.613,20 Neue Selbständige…",
-   "quellen": [
-    "WKO – Beitragswesen Selbständige 2026"
-   ]
-  },
-  "svs_mbgl": {
-   "wert": 6613.2,
-   "jahr_ok": true,
-   "kontext": "selbststaendig-machen.at – SVS-Beiträge: …Mindestbeitragsgrundlage 2026: 551,10 € im Monat, 6.613,20 € im Jahr. Höchstbeitragsgrundlage 2026: 8.085 €…",
-   "quellen": [
-    "WKO – Beitragswesen Selbständige 2026",
-    "selbststaendig-machen.at – SVS-Beiträge"
-   ]
-  },
-  "svs_hbgl": {
-   "wert": 97020.0,
-   "jahr_ok": true,
-   "kontext": "selbststaendig-machen.at – SVS-Beiträge: …Höchstbeitragsgrundlage 2026: 8.085 € im Monat, 97.020 € im Jahr. Beitragssätze: 18,5 % Pensionsversich…",
-   "quellen": [
-    "WKO – Beitragswesen Selbständige 2026",
-    "selbststaendig-machen.at – SVS-Beiträge"
-   ]
-  },
-  "svs_kv": {
-   "wert": 6.8,
-   "jahr_ok": true,
-   "kontext": "selbststaendig-machen.at – SVS-Beiträge: …Krankenversicherung 6,8 % Beitragsgrundlage, bei Gewerbetreibenden in de…",
-   "quellen": [
-    "WKO – Beitragswesen Selbständige 2026",
-    "selbststaendig-machen.at – SVS-Beiträge"
-   ]
-  },
-  "svs_pv": {
-   "wert": 18.5,
-   "jahr_ok": true,
-   "kontext": "selbststaendig-machen.at – SVS-Beiträge: …Pensionsversicherung 18,5 % Beitragsgrundlage, nachträglich an das tatsäch…",
-   "quellen": [
-    "WKO – Beitragswesen Selbständige 2026",
-    "selbststaendig-machen.at – SVS-Beiträge"
-   ]
-  },
-  "svs_uv": {
-   "wert": 12.95,
-   "jahr_ok": true,
-   "kontext": "WKO – Beitragswesen Selbständige 2026: …Unfallversicherung monatlich Quartal jährlich Beiträge € 12,95 € 38,85 € 155,40 Höherversicherung Beiträge…",
-   "quellen": [
-    "WKO – Beitragswesen Selbständige 2026",
-    "WKO – Gewerbliche SV-Beiträge (aktuell)"
    ]
   },
   "gfb_satz": {
@@ -146,10 +90,9 @@
   },
   "est_grenze_1": {
    "wert": 13539.0,
-   "jahr_ok": true,
-   "kontext": "WKO – Einkommensteuer & Absetzbeträge 2026: …Grenzsteuersatz in % < 13.539 0 0 0 > 13.539 bis 21.992 (Einkommen –…",
+   "jahr_ok": false,
+   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
     "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanzinfo.at – Einkommensteuer",
     "raisin.com – Einkommensteuer"
@@ -157,10 +100,9 @@
   },
   "est_grenze_2": {
    "wert": 21992.0,
-   "jahr_ok": true,
-   "kontext": "WKO – Einkommensteuer & Absetzbeträge 2026: …Grenzsteuersatz in % < 13.539 0 0 0 > 13.539 bis 21.992 (Einkommen –…",
+   "jahr_ok": false,
+   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
     "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanzinfo.at – Einkommensteuer",
     "raisin.com – Einkommensteuer"
@@ -168,10 +110,9 @@
   },
   "est_grenze_3": {
    "wert": 36458.0,
-   "jahr_ok": true,
-   "kontext": "WKO – Einkommensteuer & Absetzbeträge 2026: …Grenzsteuersatz in % < 13.539 0 0 0 > 13.539 bis 21.992 (Einkommen –…",
+   "jahr_ok": false,
+   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
     "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanzinfo.at – Einkommensteuer",
     "raisin.com – Einkommensteuer"
@@ -179,10 +120,9 @@
   },
   "est_grenze_4": {
    "wert": 70365.0,
-   "jahr_ok": true,
-   "kontext": "WKO – Einkommensteuer & Absetzbeträge 2026: …Grenzsteuersatz in % < 13.539 0 0 0 > 13.539 bis 21.992 (Einkommen –…",
+   "jahr_ok": false,
+   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
     "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanzinfo.at – Einkommensteuer",
     "raisin.com – Einkommensteuer"
@@ -190,10 +130,9 @@
   },
   "est_grenze_5": {
    "wert": 104859.0,
-   "jahr_ok": true,
-   "kontext": "WKO – Einkommensteuer & Absetzbeträge 2026: …Grenzsteuersatz in % < 13.539 0 0 0 > 13.539 bis 21.992 (Einkommen –…",
+   "jahr_ok": false,
+   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
     "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanzinfo.at – Einkommensteuer",
     "raisin.com – Einkommensteuer"
@@ -201,10 +140,9 @@
   },
   "est_grenze_6": {
    "wert": 1000000.0,
-   "jahr_ok": true,
-   "kontext": "WKO – Einkommensteuer & Absetzbeträge 2026: …Grenzsteuersatz in % < 13.539 0 0 0 > 13.539 bis 21.992 (Einkommen –…",
+   "jahr_ok": false,
+   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
    "quellen": [
-    "WKO – Einkommensteuer & Absetzbeträge 2026",
     "Forvis Mazars – Personalverrechnungswerte 2026",
     "finanzinfo.at – Einkommensteuer",
     "raisin.com – Einkommensteuer"
