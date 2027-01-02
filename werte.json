@@ -1,7 +1,7 @@
 {
  "format": "pensionsrechner-werte",
  "version": 1,
- "erstellt": "2027-01-01T12:54:32+00:00",
+ "erstellt": "2027-01-02T11:34:18+00:00",
  "jahr": 2027,
  "quellen": [
   "WKO – Gewerbliche SV-Beiträge (aktuell)",
@@ -17,11 +17,11 @@
  ],
  "werte": {
   "svs_uv": {
-   "wert": 12.95,
-   "jahr_ok": false,
-   "kontext": "WKO – Gewerbliche SV-Beiträge (aktuell): …Unfallversicherung (UV) ist ein (einkommensunabhängiger) Pauschalbetrag von € 12,95 für jeden Kalendermonat zu entrichten. Beitragss…",
+   "wert": 13.55,
+   "jahr_ok": true,
+   "kontext": "selbststaendig-machen.at – SVS-Beiträge: …Unfallversicherung: 13,55 € im Monat, unabhängig vom Einkommen. Fällig sin…",
    "quellen": [
-    "WKO – Gewerbliche SV-Beiträge (aktuell)"
+    "selbststaendig-machen.at – SVS-Beiträge"
    ]
   },
   "pab": {
@@ -83,69 +83,89 @@
   "gfb_max_gewinn": {
    "wert": 33000.0,
    "jahr_ok": false,
-   "kontext": "finanzinfo.at – Einkommensteuer: …Gewinnfreibetrag über 33.000 Euro, durch begünstigte Wirtschaftsgüter oder Wer…",
+   "kontext": "finanzinfo.at – Einkommensteuer: …Gewinnfreibetrag über 33.000 Euro, durch begünstigte Wirtschaftsgüter voll ged…",
    "quellen": [
     "finanzinfo.at – Einkommensteuer"
    ]
   },
-  "est_grenze_1": {
-   "wert": 13539.0,
-   "jahr_ok": false,
-   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
+  "svs_mbgl": {
+   "wert": 6613.2,
+   "jahr_ok": true,
+   "kontext": "selbststaendig-machen.at – SVS-Beiträge: …Mindestbeitragsgrundlage 2027: 551,10 € im Monat, 6.613,20 € im Jahr, gleich wie 2026. Höchstbeitragsgrundl…",
    "quellen": [
-    "Forvis Mazars – Personalverrechnungswerte 2026",
-    "finanzinfo.at – Einkommensteuer",
-    "raisin.com – Einkommensteuer"
+    "selbststaendig-machen.at – SVS-Beiträge"
+   ]
+  },
+  "svs_hbgl": {
+   "wert": 103740.0,
+   "jahr_ok": true,
+   "kontext": "selbststaendig-machen.at – SVS-Beiträge: …Höchstbeitragsgrundlage 2027: 8.645 € im Monat, 103.740 € im Jahr (2026: 8.085 € und 97.020 €). Beitrags…",
+   "quellen": [
+    "selbststaendig-machen.at – SVS-Beiträge"
+   ]
+  },
+  "svs_kv": {
+   "wert": 6.8,
+   "jahr_ok": true,
+   "kontext": "selbststaendig-machen.at – SVS-Beiträge: …Krankenversicherung 6,8 % Beitragsgrundlage, bei Gewerbetreibenden in de…",
+   "quellen": [
+    "selbststaendig-machen.at – SVS-Beiträge"
+   ]
+  },
+  "svs_pv": {
+   "wert": 18.5,
+   "jahr_ok": true,
+   "kontext": "selbststaendig-machen.at – SVS-Beiträge: …Pensionsversicherung sinkt von 18,5 % auf 10,18 % der Beitragsgrundlage (§ 27 Abs. 6…",
+   "quellen": [
+    "selbststaendig-machen.at – SVS-Beiträge"
+   ]
+  },
+  "est_grenze_1": {
+   "wert": 13846.0,
+   "jahr_ok": false,
+   "kontext": "finanzinfo.at – Einkommensteuer: …Einkommensteuer 2027? Bis 13.846 Euro null Prozent, danach in fünf Stufen 20, 30,…",
+   "quellen": [
+    "finanzinfo.at – Einkommensteuer"
    ]
   },
   "est_grenze_2": {
-   "wert": 21992.0,
+   "wert": 22491.0,
    "jahr_ok": false,
-   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
+   "kontext": "finanzinfo.at – Einkommensteuer: …Einkommensteuer 2027? Bis 13.846 Euro null Prozent, danach in fünf Stufen 20, 30,…",
    "quellen": [
-    "Forvis Mazars – Personalverrechnungswerte 2026",
-    "finanzinfo.at – Einkommensteuer",
-    "raisin.com – Einkommensteuer"
+    "finanzinfo.at – Einkommensteuer"
    ]
   },
   "est_grenze_3": {
-   "wert": 36458.0,
+   "wert": 37285.0,
    "jahr_ok": false,
-   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
+   "kontext": "finanzinfo.at – Einkommensteuer: …Einkommensteuer 2027? Bis 13.846 Euro null Prozent, danach in fünf Stufen 20, 30,…",
    "quellen": [
-    "Forvis Mazars – Personalverrechnungswerte 2026",
-    "finanzinfo.at – Einkommensteuer",
-    "raisin.com – Einkommensteuer"
+    "finanzinfo.at – Einkommensteuer"
    ]
   },
   "est_grenze_4": {
-   "wert": 70365.0,
+   "wert": 71960.0,
    "jahr_ok": false,
-   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
+   "kontext": "finanzinfo.at – Einkommensteuer: …Einkommensteuer 2027? Bis 13.846 Euro null Prozent, danach in fünf Stufen 20, 30,…",
    "quellen": [
-    "Forvis Mazars – Personalverrechnungswerte 2026",
-    "finanzinfo.at – Einkommensteuer",
-    "raisin.com – Einkommensteuer"
+    "finanzinfo.at – Einkommensteuer"
    ]
   },
   "est_grenze_5": {
-   "wert": 104859.0,
+   "wert": 107236.0,
    "jahr_ok": false,
-   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
+   "kontext": "finanzinfo.at – Einkommensteuer: …Einkommensteuer 2027? Bis 13.846 Euro null Prozent, danach in fünf Stufen 20, 30,…",
    "quellen": [
-    "Forvis Mazars – Personalverrechnungswerte 2026",
-    "finanzinfo.at – Einkommensteuer",
-    "raisin.com – Einkommensteuer"
+    "finanzinfo.at – Einkommensteuer"
    ]
   },
   "est_grenze_6": {
    "wert": 1000000.0,
    "jahr_ok": false,
-   "kontext": "Forvis Mazars – Personalverrechnungswerte 2026: …Steuersatz bis 13.539 Euro 0 % über 13.539 bis 21.992 Euro 20 % übe…",
+   "kontext": "finanzinfo.at – Einkommensteuer: …Einkommensteuer 2027? Bis 13.846 Euro null Prozent, danach in fünf Stufen 20, 30,…",
    "quellen": [
-    "Forvis Mazars – Personalverrechnungswerte 2026",
-    "finanzinfo.at – Einkommensteuer",
-    "raisin.com – Einkommensteuer"
+    "finanzinfo.at – Einkommensteuer"
    ]
   }
  }
